@@ -1,0 +1,5 @@
+# gitleaks 誤報清單：一行一個指紋，每一條都要寫理由
+# 2026-12-04 加：docs/logs 兩份 m05 log 的 api_key 是 LiteLLM 加密後的密文，不是明文 key；
+# 底下那把 OpenAI key（m0-m05-lab）10/26 已過期，GitHub Secret scanning 也沒有警報
+59c33f5fb16ff15a1f40d48d5ad94772145d7265:docs/logs/m05-model-new.log:generic-api-key:15
+59c33f5fb16ff15a1f40d48d5ad94772145d7265:docs/logs/m05-model-new-priced.log:generic-api-key:18
